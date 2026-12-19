@@ -7,7 +7,7 @@ export default function TopBar() {
       <div className="max-w-content mx-auto px-6 h-[38px] flex items-center justify-between">
         <span>{COMPANY.tagline}</span>
         <div className="flex items-center gap-5">
-          <a href="#contact" className="hidden md:inline-flex items-center gap-1.5 hover:text-white transition-colors">
+          <a href="/#contact" className="hidden md:inline-flex items-center gap-1.5 hover:text-white transition-colors">
             <MapPin size={13} /> {COMPANY.location}
           </a>
           <a href={COMPANY.phoneHref} className="inline-flex items-center gap-1.5 hover:text-white transition-colors">

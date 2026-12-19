@@ -27,19 +27,19 @@ export default function Navbar() {
         }`}
       >
         <div className="max-w-content mx-auto px-6 h-[78px] flex items-center justify-between">
-          <a href="#home" className="flex items-center gap-[11px]">
+          <a href="/#home" className="flex items-center gap-[11px]">
             <Image src="/logo-js.png" alt="J. S. Engineering" width={200} height={500}/>
           </a>
 
           <nav className="hidden [@media(min-width:1080px)]:flex items-center gap-0.5">
-            <a className="px-[15px] py-2.5 text-[14.5px] font-semibold text-white rounded-md hover:bg-white/15 transition-colors" href="#home">
+            <a className="px-[15px] py-2.5 text-[14.5px] font-semibold text-white rounded-md hover:bg-white/15 transition-colors" href="/#home">
               Home
             </a>
-            <a className="px-[15px] py-2.5 text-[14.5px] font-semibold text-white rounded-md hover:bg-white/15 transition-colors" href="#about">
+            <a className="px-[15px] py-2.5 text-[14.5px] font-semibold text-white rounded-md hover:bg-white/15 transition-colors" href="/#about">
               About Us
             </a>
 
-              <a className="px-[15px] py-2.5 text-[14.5px] font-semibold text-white rounded-md hover:bg-white/15 transition-colors flex items-center gap-1.5" href="#products">
+              <a className="px-[15px] py-2.5 text-[14.5px] font-semibold text-white rounded-md hover:bg-white/15 transition-colors flex items-center gap-1.5" href="/#products">
                 Products 
               </a>
 
@@ -63,7 +63,7 @@ export default function Navbar() {
               <Phone size={18} />
             </a>
             <a
-              href="#contact"
+              href="/#contact"
               className="hidden [@media(min-width:1080px)]:inline-flex items-center gap-2.5 bg-white hover:bg-ember-dark text-ember hover:text-white font-semibold text-[15px] px-6 py-3.5 rounded-md transition-colors group"
             >
               GET A QUOTE
@@ -113,7 +113,7 @@ export default function Navbar() {
         </div>
         <div className="p-5 border-t border-white/10 flex flex-col gap-2.5">
           <a
-            href="#contact"
+            href="/#contact"
             onClick={() => setMobileOpen(false)}
             className="flex justify-center items-center gap-2 bg-ember text-white font-semibold py-3.5 rounded-md"
           >

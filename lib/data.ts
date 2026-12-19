@@ -95,24 +95,25 @@ export const faqs = [
 ];
 
 export const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About Us", href: "#about" },
-  { label: "Expertise", href: "#expertise" },
-  { label: "Projects", href: "#why" },
-  { label: "Clients", href: "#clients" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/#home" },
+  { label: "About Us", href: "/#about" },
+  { label: "Expertise", href: "/#expertise" },
+  { label: "Projects", href: "/#why" },
+  { label: "Clients", href: "/#clients" },
+  { label: "FAQ", href: "/#faq" },
+  { label: "Blog", href: "/blog" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export const megaMenuLinks = [
-  { label: "Bread Slicing Machines", href: "#products" },
-  { label: "Toast Slicing Machines", href: "#products" },
-  { label: "Gravity Bread Slicers", href: "#products" },
-  { label: "Cake Slicing Machines", href: "#products" },
-  { label: "Round Roll Slicing Machines", href: "#products" },
-  { label: "Small Bakery Equipment", href: "#products" },
-  { label: "Bakery Machinery", href: "#products" },
-  { label: "Project Consultancy", href: "#expertise" },
+  { label: "Bread Slicing Machines", href: "/#products" },
+  { label: "Toast Slicing Machines", href: "/#products" },
+  { label: "Gravity Bread Slicers", href: "/#products" },
+  { label: "Cake Slicing Machines", href: "/#products" },
+  { label: "Round Roll Slicing Machines", href: "/#products" },
+  { label: "Small Bakery Equipment", href: "/#products" },
+  { label: "Bakery Machinery", href: "/#products" },
+  { label: "Project Consultancy", href: "/#expertise" },
 ];
 
 export const clients = ["Britannia", "Modern Bread", "Harvest Gold", "Bonn", "Kitty Industries"];

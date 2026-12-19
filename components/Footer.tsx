@@ -52,32 +52,32 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-display text-sm tracking-wide mb-5">COMPANY</h4>
             <ul className="flex flex-col gap-3">
-              <li><a href="#about" className="text-sm hover:text-white transition-colors">About Us</a></li>
-              <li><a href="#expertise" className="text-sm hover:text-white transition-colors">Our Expertise</a></li>
-              <li><a href="#why" className="text-sm hover:text-white transition-colors">Projects</a></li>
-              <li><a href="#clients" className="text-sm hover:text-white transition-colors">Clients</a></li>
-              <li><a href="#contact" className="text-sm hover:text-white transition-colors">Contact</a></li>
+              <li><a href="/#about" className="text-sm hover:text-white transition-colors">About Us</a></li>
+              <li><a href="/#expertise" className="text-sm hover:text-white transition-colors">Our Expertise</a></li>
+              <li><a href="/#why" className="text-sm hover:text-white transition-colors">Projects</a></li>
+              <li><a href="/#clients" className="text-sm hover:text-white transition-colors">Clients</a></li>
+              <li><a href="/#contact" className="text-sm hover:text-white transition-colors">Contact</a></li>
             </ul>
           </div>
 
           <div>
             <h4 className="text-white font-display text-sm tracking-wide mb-5">PRODUCTS</h4>
             <ul className="flex flex-col gap-3">
-              <li><a href="#products" className="text-sm hover:text-white transition-colors">Bread Slicing Machines</a></li>
-              <li><a href="#products" className="text-sm hover:text-white transition-colors">Toast Slicing Machines</a></li>
-              <li><a href="#products" className="text-sm hover:text-white transition-colors">Gravity Slicers</a></li>
-              <li><a href="#products" className="text-sm hover:text-white transition-colors">Cake Slicing Machines</a></li>
-              <li><a href="#products" className="text-sm hover:text-white transition-colors">Bakery Equipment</a></li>
+              <li><a href="/#products" className="text-sm hover:text-white transition-colors">Bread Slicing Machines</a></li>
+              <li><a href="/#products" className="text-sm hover:text-white transition-colors">Toast Slicing Machines</a></li>
+              <li><a href="/#products" className="text-sm hover:text-white transition-colors">Gravity Slicers</a></li>
+              <li><a href="/#products" className="text-sm hover:text-white transition-colors">Cake Slicing Machines</a></li>
+              <li><a href="/#products" className="text-sm hover:text-white transition-colors">Bakery Equipment</a></li>
             </ul>
           </div>
 
           <div>
             <h4 className="text-white font-display text-sm tracking-wide mb-5">SERVICES</h4>
             <ul className="flex flex-col gap-3 mb-5">
-              <li><a href="#expertise" className="text-sm hover:text-white transition-colors">Turnkey Bakery Projects</a></li>
-              <li><a href="#expertise" className="text-sm hover:text-white transition-colors">Project Consultancy</a></li>
-              <li><a href="#why" className="text-sm hover:text-white transition-colors">Customized Machinery</a></li>
-              <li><a href="#faq" className="text-sm hover:text-white transition-colors">Technical Support</a></li>
+              <li><a href="/#expertise" className="text-sm hover:text-white transition-colors">Turnkey Bakery Projects</a></li>
+              <li><a href="/#expertise" className="text-sm hover:text-white transition-colors">Project Consultancy</a></li>
+              <li><a href="/#why" className="text-sm hover:text-white transition-colors">Customized Machinery</a></li>
+              <li><a href="/#faq" className="text-sm hover:text-white transition-colors">Technical Support</a></li>
             </ul>
             {sent ? (
               <p className="text-white text-sm">
