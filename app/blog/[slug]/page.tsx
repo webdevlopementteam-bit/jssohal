@@ -60,8 +60,20 @@ function Block({ block }: { block: BlogBlock }) {
       );
     case "h3":
       return <h3 className="font-display font-bold text-[19px] mt-7 mb-2.5">{block.text}</h3>;
-    case "p":
-      return <p className="mb-5">{block.text}</p>;
+    case "p": {
+      const { text, link } = block;
+      const start = link ? text.indexOf(link.text) : -1;
+      if (!link || start === -1) return <p className="mb-5">{text}</p>;
+      return (
+        <p className="mb-5">
+          {text.slice(0, start)}
+          <a href={link.href} className="font-semibold text-ember underline underline-offset-2 hover:text-ember-dark">
+            {link.text}
+          </a>
+          {text.slice(start + link.text.length)}
+        </p>
+      );
+    }
     case "ul":
       return (
         <ul className="mb-6 space-y-2.5">

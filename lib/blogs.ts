@@ -1,7 +1,8 @@
 export type BlogBlock =
   | { type: "h2"; text: string }
   | { type: "h3"; text: string }
-  | { type: "p"; text: string }
+  /** `link` turns the first occurrence of `link.text` in the paragraph into a link */
+  | { type: "p"; text: string; link?: { text: string; href: string } }
   | { type: "ul"; items: string[] }
   | { type: "ol"; items: string[] }
   /** List of "Label: description" pairs, rendered with a bold label */
@@ -61,6 +62,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         text: "A High Speed Bread Slicer Machine is specialized bakery equipment used to cut baked bread into uniform slices quickly and consistently. It is designed for commercial bakeries, bread manufacturing plants and food-processing businesses that handle regular bread production.",
+        link: { text: "High Speed Bread Slicer Machine", href: "/" },
       },
       {
         type: "p",
@@ -207,6 +209,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         text: "J. S. Engineering is an established bakery machinery manufacturer founded in 1948 by S. Jaswant Singh Sohal. With experience spanning three generations, the company specializes in bakery slicing equipment for commercial production requirements.",
+        link: { text: "J. S. Engineering", href: "/" },
       },
       {
         type: "p",
