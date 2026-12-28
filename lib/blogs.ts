@@ -56,6 +56,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         text: "The bread manufacturing machine price in India depends on the machine type, production capacity, automation level and required features. Basic bakery equipment generally requires a lower investment, while advanced commercial and industrial machinery can cost significantly more. There is no single fixed price for every bakery machine because each bakery has different production requirements. For an accurate quotation, buyers should compare machine specifications, capacity and manufacturer support before making a purchase.",
+        link: { text: "bread manufacturing machine price in India", href: "/" },
       },
       {
         type: "p",
