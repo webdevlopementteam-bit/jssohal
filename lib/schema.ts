@@ -1,4 +1,4 @@
-import { SITE_URL, faqs, topProducts } from "./data";
+import { SITE_URL, faqs } from "./data";
 
 const ORG_ID = `${SITE_URL}/#organization`;
 const BUSINESS_ID = `${SITE_URL}/#localbusiness`;
@@ -76,24 +76,6 @@ const localBusiness = {
     { "@type": "AdministrativeArea", name: "Delhi NCR" },
     { "@type": "Country", name: "India" },
   ],
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Bakery Machinery",
-    itemListElement: topProducts.map((p) => ({
-      "@type": "Offer",
-      itemOffered:
-        p.name === "Bakery Projects & Consultancy"
-          ? { "@type": "Service", name: p.name, description: p.description }
-          : {
-              "@type": "Product",
-              name: p.name,
-              description: p.description,
-              image: `${SITE_URL}${p.image}`,
-              brand: { "@type": "Brand", name: "J. S. Engineering" },
-              manufacturer: { "@id": ORG_ID },
-            },
-    })),
-  },
 };
 
 const website = {
